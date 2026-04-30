@@ -175,6 +175,7 @@
             // 
             // picCanvas
             // 
+            picCanvas.BackColor = Color.White;
             picCanvas.Dock = DockStyle.Bottom;
             picCanvas.Location = new Point(30, 291);
             picCanvas.Name = "picCanvas";
