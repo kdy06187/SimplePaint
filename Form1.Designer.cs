@@ -153,6 +153,7 @@
             btnOpenFile.TabIndex = 4;
             btnOpenFile.Text = "열기";
             btnOpenFile.UseVisualStyleBackColor = true;
+            btnOpenFile.Click += btnOpenFile_Click;
             // 
             // btnSaveFile
             // 
@@ -162,6 +163,7 @@
             btnSaveFile.TabIndex = 4;
             btnSaveFile.Text = "저장";
             btnSaveFile.UseVisualStyleBackColor = true;
+            btnSaveFile.Click += btnSaveFile_Click;
             // 
             // picCanvas
             // 
