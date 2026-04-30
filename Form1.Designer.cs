@@ -85,7 +85,7 @@
             // 
             // btnRectangle
             // 
-            btnRectangle.Image = Properties.Resources.btnImg__3_;
+            btnRectangle.Image = Properties.Resources.btnImg__2_;
             btnRectangle.ImageAlign = ContentAlignment.TopCenter;
             btnRectangle.Location = new Point(119, 58);
             btnRectangle.Margin = new Padding(5);
@@ -98,7 +98,7 @@
             // 
             // btnLine
             // 
-            btnLine.Image = Properties.Resources.btnImg__2_;
+            btnLine.Image = Properties.Resources.btnImg__3_;
             btnLine.ImageAlign = ContentAlignment.TopCenter;
             btnLine.Location = new Point(6, 58);
             btnLine.Margin = new Padding(5);
