@@ -60,6 +60,7 @@
             // 
             // gbxRect
             // 
+            gbxRect.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             gbxRect.Controls.Add(btnCircle);
             gbxRect.Controls.Add(btnRectangle);
             gbxRect.Controls.Add(btnLine);
@@ -72,6 +73,7 @@
             // 
             // btnCircle
             // 
+            btnCircle.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnCircle.Image = Properties.Resources.btnImg__1_;
             btnCircle.ImageAlign = ContentAlignment.TopCenter;
             btnCircle.Location = new Point(232, 58);
@@ -85,6 +87,7 @@
             // 
             // btnRectangle
             // 
+            btnRectangle.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnRectangle.Image = Properties.Resources.btnImg__2_;
             btnRectangle.ImageAlign = ContentAlignment.TopCenter;
             btnRectangle.Location = new Point(119, 58);
@@ -98,6 +101,7 @@
             // 
             // btnLine
             // 
+            btnLine.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnLine.Image = Properties.Resources.btnImg__3_;
             btnLine.ImageAlign = ContentAlignment.TopCenter;
             btnLine.Location = new Point(6, 58);
@@ -111,6 +115,7 @@
             // 
             // gbxColor
             // 
+            gbxColor.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             gbxColor.Controls.Add(cmbColor);
             gbxColor.Location = new Point(404, 116);
             gbxColor.Name = "gbxColor";
@@ -130,6 +135,7 @@
             // 
             // gbxLine
             // 
+            gbxLine.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             gbxLine.Controls.Add(trbLineWidth);
             gbxLine.Location = new Point(682, 116);
             gbxLine.Name = "gbxLine";
@@ -147,6 +153,7 @@
             // 
             // btnOpenFile
             // 
+            btnOpenFile.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnOpenFile.Location = new Point(975, 174);
             btnOpenFile.Name = "btnOpenFile";
             btnOpenFile.Size = new Size(107, 90);
@@ -157,6 +164,7 @@
             // 
             // btnSaveFile
             // 
+            btnSaveFile.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
             btnSaveFile.Location = new Point(1108, 174);
             btnSaveFile.Name = "btnSaveFile";
             btnSaveFile.Size = new Size(107, 90);
@@ -171,6 +179,7 @@
             picCanvas.Location = new Point(30, 291);
             picCanvas.Name = "picCanvas";
             picCanvas.Size = new Size(1214, 333);
+            picCanvas.SizeMode = PictureBoxSizeMode.AutoSize;
             picCanvas.TabIndex = 5;
             picCanvas.TabStop = false;
             // 
